@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/1202-smallest-string-with-swaps) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/1844-replace-all-digits-with-characters) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2301-match-substring-after-replacement) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/0678-valid-parenthesis-string) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/suryansh-bhatnagar-53/LeetCode-Practice/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
